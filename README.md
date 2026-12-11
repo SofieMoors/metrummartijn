@@ -88,3 +88,7 @@ Examines how scribes affected verse length and rhythm.
  
 ### 3. `nieuw_model.ipynb`: Confidence analysis with a new scansion model
 Uses the ranked scansions from a new model to measure how much "effort" it takes to find a scansion that satisfies the beat constraint (does a compliant scansion appear in the top 3, and at which rank?), per part and per manuscript.
+
+## Acknowledgements
+
+This research is part of the project *Constrained* by Sofie Moors, funded by the Research Foundation – Flanders (FWO), project number 1182725N, under the supervision of Remco Sleiderink, Mike Kestemont and Karina van Dalen-Oskam. Generative AI (Claude Sonnet 4.5, Anthropic) was used to help refine prompts used in the analysis and to generate and debug code.

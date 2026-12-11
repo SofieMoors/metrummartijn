@@ -67,3 +67,24 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 ---
+
+The notebooks are written in Dutch.
+ 
+### 1. `maerlants_maatgevoel.ipynb`: §4.1 Maerlant’s Sense of Metre
+Tests whether the *Martijn Trilogy* shows a consistent rhythmic pattern.
+- Converts scansions into stress patterns (`w`/`S`) per verse and per witness
+- Tests the association between rhyme type (A/B) and number of beats, separately for M1, M2 and M3
+- Visualises the results with association plots and a heatmap per stanza position
+- Compares with the *Rijmbijbel* 
+- Analyses the distribution of verse length in both corpora
+ 
+### 2. `ritme_kopiist.ipynb`: §4.2 Sense of Rhythm of a Scribe
+Examines how scribes affected verse length and rhythm.
+- Close reading of lines that, according to the scansion, do *not* satisfy the beat constraint
+- Mean deviation in syllable count per witness relative to the verse average
+- Statistical testing of scribal influence 
+- Correlation between verse length and the dimensions of the writing support (margins, written area)
+- Abbreviation ratio per manuscript, computed from the TEI-XML (`<abbr>` vs. `<expan>`)
+ 
+### 3. `nieuw_model.ipynb`: Confidence analysis with a new scansion model
+Uses the ranked scansions from a new model to measure how much "effort" it takes to find a scansion that satisfies the beat constraint (does a compliant scansion appear in the top 3, and at which rank?), per part and per manuscript.

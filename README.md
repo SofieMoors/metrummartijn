@@ -64,6 +64,6 @@ cd metrummartijn
 python -m venv .venv
 source .venv/bin/activate        
 
-pip install numpy pandas scipy statsmodels matplotlib seaborn lxml tqdm grapheme collatex jupyter
+pip install -r requirements.txt
 ```
 ---
